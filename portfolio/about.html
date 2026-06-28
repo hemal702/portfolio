@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Hemal Makwana — 3D Animator & Motion Graphics Director. Background, statistics, skillset, and career achievements.">
+  <title>About Me — Hemal Makwana</title>
+
+  <!-- Google Fonts: Space Grotesk + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+  </script>
+
+  <link rel="stylesheet" href="style-v2.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Glitch Transition Overlay -->
+  <div class="page-glitch-overlay" id="glitch-overlay">
+    <div class="glitch-overlay-text">ABOUT ME</div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"  id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- =============================================
+       NAVIGATION
+       ============================================= -->
+  <header id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo" aria-label="Hemal Makwana Home">
+        <svg class="logo-svg" viewBox="0 0 72 52" width="58" height="42" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hm-g1" x1="0" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+              <stop offset="0%"   stop-color="#e8e4ff"/>
+              <stop offset="100%" stop-color="#7B6EF6"/>
+            </linearGradient>
+            <linearGradient id="hm-g2" x1="28" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+              <stop offset="0%"   stop-color="#7B6EF6"/>
+              <stop offset="100%" stop-color="#E8FF57"/>
+            </linearGradient>
+            <linearGradient id="hm-g3" x1="0" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+              <stop offset="0%"   stop-color="rgba(123,110,246,0.6)"/>
+              <stop offset="100%" stop-color="rgba(232,255,87,0.4)"/>
+            </linearGradient>
+          </defs>
+          <ellipse class="logo-pulse" cx="36" cy="26" rx="34" ry="24" stroke="rgba(123,110,246,0.35)" stroke-width="0.8" fill="none"/>
+          <path class="lp lp-br" d="M2 16 L2 3 L15 3" stroke="url(#hm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+          <path class="lp lp-br" d="M57 3 L70 3 L70 16" stroke="url(#hm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+          <path class="lp lp-br" d="M2 36 L2 49 L15 49" stroke="url(#hm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+          <path class="lp lp-br" d="M57 49 L70 49 L70 36" stroke="url(#hm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+          <line class="lp lp-h" x1="10" y1="9" x2="10" y2="43" stroke="url(#hm-g1)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <line class="lp lp-h" x1="10" y1="26" x2="30" y2="26" stroke="url(#hm-g1)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <line class="lp lp-h" x1="30" y1="9" x2="30" y2="43" stroke="url(#hm-g1)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <line class="lp lp-m" x1="30" y1="9"  x2="44" y2="32" stroke="url(#hm-g2)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <line class="lp lp-m" x1="44" y1="32" x2="58" y2="9" stroke="url(#hm-g2)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <line class="lp lp-m" x1="58" y1="9"  x2="58" y2="43" stroke="url(#hm-g2)" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>
+          <circle class="lp-dot" cx="36" cy="48" r="1.8" fill="#7B6EF6" opacity="0"/>
+        </svg>
+      </a>
+      <button class="hamburger magnetic" id="hamburger-menu" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger-box">
+          <span class="hamburger-inner"></span>
+        </span>
+      </button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#hero" class="nav-link" id="nav-home">Home</a></li>
+          <li><a href="index.html#work"  class="nav-link" id="nav-work">Work</a></li>
+          <li><a href="about.html" class="nav-link active" id="nav-about">About Me</a></li>
+          <li><a href="index.html#services" class="nav-link" id="nav-services">Services</a></li>
+          <li><a href="#contact"   class="nav-link cta-link" id="nav-contact">Let's Talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =============================================
+       HERO SECTION
+       ============================================= -->
+  <section id="hero" class="hero-section" aria-label="Hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-tag" id="about-hero-tag" style="opacity: 0; transform: translateY(30px);">
+        <span class="tag-dot"></span>
+        <span>Creative Designer &nbsp;·&nbsp; Mumbai, India</span>
+      </div>
+
+      <h1 class="hero-headline">
+        <span class="hero-firstname" id="about-hero-line-1" style="opacity: 0; transform: translateY(30px);">Hemal</span>
+        <span class="hero-lastname"  id="about-hero-line-2" style="opacity: 0; transform: translateY(40px);">MAKWANA</span>
+      </h1>
+
+      <p class="hero-sub" id="about-hero-sub" style="opacity: 0; transform: translateY(20px);">3D Animation &nbsp;·&nbsp; Motion Graphics &nbsp;·&nbsp; Brand Design</p>
+
+      <div class="hero-actions" id="about-hero-actions" style="opacity: 0; transform: translateY(20px);">
+        <a href="#about-details" class="btn btn-primary magnetic" id="btn-view-details">
+          <span>About Me</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 3V13M8 13L3 8M8 13L13 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ABOUT ME DETAILS (MOVED FROM HOMEPAGE)
+       ============================================= -->
+  <section id="about-details" class="section about-section" aria-label="About Details">
+    <div class="container">
+      <div class="about-details-centered reveal-up">
+        
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; margin-bottom: 2rem;">
+          <div class="section-tag" style="margin-bottom: 0;">About Me</div>
+          <div class="about-status-badge">
+            <span class="status-dot"></span>
+            <span>Available for contract &amp; freelance projects</span>
+          </div>
+        </div>
+
+        <h2 class="about-headline">
+          Crafting digital <em>worlds</em>, one frame at a time.
+        </h2>
+        
+        <p class="about-text">I am Hemal Makwana, a creative director and visual designer specializing in building immersive digital experiences through advanced motion, 3D visualization, and visual storytelling. My work focuses on helping brands establish a modern, impactful presence by merging cinematic execution with 3D product animations and custom brand systems.</p>
+        <p class="about-text">I enjoy designing frames that feel clean, cinematic, and attention-grabbing while preserving structural clarity and purpose. Whether delivering high-fidelity product showcases, promotional visual campaigns, or comprehensive brand identities, I am dedicated to bridging artistic innovation with functional presentation.</p>
+
+        <div class="about-tools" aria-label="Software tools">
+          <span>Adobe After Effects </span>
+          <span>Maya</span>
+          <span>Adobe Premier pro</span>
+          <span>Adobe Illustrator</span>
+          <span>Adobe Animate</span>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       STATS SECTION
+       ============================================= -->
+  <section class="section stats-section reveal-up" aria-label="Statistics">
+    <div class="container">
+      <div class="stats-grid-horizontal">
+        <!-- Card 1 -->
+        <div class="stat-card">
+          <div class="stat-num" data-target="6" data-suffix="+">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <!-- Card 2 -->
+        <div class="stat-card">
+          <div class="stat-num" data-target="50" data-suffix="+">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <!-- Card 3 -->
+        <div class="stat-card">
+          <div class="stat-num" data-target="20" data-suffix="+">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <!-- Card 4 -->
+        <div class="stat-card">
+          <div class="stat-num" data-target="3" data-suffix="">0</div>
+          <div class="stat-label">Countries Worked In</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       WORK HIGHLIGHT SECTION
+       ============================================= -->
+  <section id="work-highlight" class="section work-section" aria-label="Work Highlights">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div class="section-tag">Highlights</div>
+        <h2 class="section-title">Selected <em>Works</em></h2>
+      </div>
+
+      <!-- Grid of 1 Highlighted Card -->
+      <div class="work-grid-3x3" id="bento-grid">
+
+        <!-- Card 1 -->
+        <article class="bento-card" id="card-1"
+          data-category="3d-anim"
+          data-video="https://player.vimeo.com/external/409217038.sd.mp4?s=ad763e0fc1e26127fc1702f37c35582f5eb5cb95&profile_id=165"
+          data-description="A premium product visualization highlighting cinematic macro details of a luxury mechanical timepiece. Focused on custom metal anisotropic reflections, complex gear assembly modeling, and micro-camera move layouts."
+          tabindex="0" role="button" aria-label="Play Panther Air Cooler video">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1200&auto=format&fit=crop" alt="Panther Air Cooler — 3D Animation" loading="lazy">
+          </div>
+          <div class="card-info">
+            <div class="card-meta">
+              <span class="card-cat">3D Animation</span>
+              <span class="card-client">Modish</span>
+            </div>
+            <h3 class="card-title">Panther Air Cooler</h3>
+          </div>
+          <div class="card-hover-cta" aria-hidden="true">
+            <span>Play</span>
+            <div class="play-btn-circle">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M6 4.5L13.5 9L6 13.5V4.5Z" fill="currentColor"/></svg>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Redirect to Homepage Work Section Button -->
+      <div class="more-works-wrap reveal-up" style="display: flex; justify-content: center; margin-top: 3.5rem;">
+        <a href="index.html#work" class="btn-round-more magnetic" id="btn-redirect-work">
+          More<br>Works
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       TRUSTED BY SECTION (Infinity Brand Slider)
+       ============================================= -->
+  <section id="trusted-by" class="section trusted-section" aria-label="Trusted By">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div class="section-tag">Clients</div>
+        <h2 class="section-title">Trusted <em>By</em></h2>
+      </div>
+    </div>
+
+    <!-- Infinite Brand Slider -->
+    <div class="brand-slider" aria-hidden="true">
+      <div class="brand-track">
+        <!-- Brand Box 1 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 15C15 25 35 25 35 35" stroke="#7B6EF6" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M35 15C35 25 15 25 15 35" stroke="#E8FF57" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="25" cy="25" r="3" fill="#7B6EF6"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">VORTEX</text>
+          </svg>
+        </div>
+        <!-- Brand Box 2 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 14V36M14 25H36M17 17L33 33M33 17L17 33" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="25" cy="25" r="3" fill="#7B6EF6"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">NOVA</text>
+          </svg>
+        </div>
+        <!-- Brand Box 3 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 12L37 19V33L25 40L13 33V19L25 12Z" stroke="#7B6EF6" stroke-width="1.8"/>
+            <path d="M18 28V22L25 27L32 22V28" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">MODISH</text>
+          </svg>
+        </div>
+        <!-- Brand Box 4 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 32C22 32 20 18 27 18C34 18 32 32 39 32" stroke="#E8FF57" stroke-width="2" stroke-linecap="round"/>
+            <path d="M18 25C23 20 27 20 32 25" stroke="#7B6EF6" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">ECO AIR</text>
+          </svg>
+        </div>
+        <!-- Brand Box 5 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="25" r="8" stroke="#7B6EF6" stroke-width="2"/>
+            <circle cx="30" cy="25" r="8" stroke="#E8FF57" stroke-width="2"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">GOLIWALA</text>
+          </svg>
+        </div>
+        <!-- Brand Box 6 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 15V19M21 15H29" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M21 21H29L33 33C34 36 31 38 28 38H22C19 38 16 36 17 33L21 21Z" stroke="#7B6EF6" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="25" cy="30" r="2.5" fill="#E8FF57"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">CREATIVE</text>
+          </svg>
+        </div>
+        <!-- Brand Box 7 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 15L35 32H15L25 15Z" stroke="#7B6EF6" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="25" cy="15" r="3" fill="#E8FF57"/>
+            <circle cx="35" cy="32" r="3" fill="#E8FF57"/>
+            <circle cx="15" cy="32" r="3" fill="#E8FF57"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">NEXUS</text>
+          </svg>
+        </div>
+        <!-- Brand Box 8 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 25H25L35 15" stroke="#7B6EF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 25L35 35" stroke="#E8FF57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 25L38 25" stroke="#5C5A72" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">SPECTRA</text>
+          </svg>
+        </div>
+
+        <!-- DUPLICATED FOR INFINITE SCROLLING -->
+        <!-- Brand Box 1 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 15C15 25 35 25 35 35" stroke="#7B6EF6" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M35 15C35 25 15 25 15 35" stroke="#E8FF57" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="25" cy="25" r="3" fill="#7B6EF6"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">VORTEX</text>
+          </svg>
+        </div>
+        <!-- Brand Box 2 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 14V36M14 25H36M17 17L33 33M33 17L17 33" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="25" cy="25" r="3" fill="#7B6EF6"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">NOVA</text>
+          </svg>
+        </div>
+        <!-- Brand Box 3 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 12L37 19V33L25 40L13 33V19L25 12Z" stroke="#7B6EF6" stroke-width="1.8"/>
+            <path d="M18 28V22L25 27L32 22V28" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">MODISH</text>
+          </svg>
+        </div>
+        <!-- Brand Box 4 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 32C22 32 20 18 27 18C34 18 32 32 39 32" stroke="#E8FF57" stroke-width="2" stroke-linecap="round"/>
+            <path d="M18 25C23 20 27 20 32 25" stroke="#7B6EF6" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">ECO AIR</text>
+          </svg>
+        </div>
+        <!-- Brand Box 5 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="25" r="8" stroke="#7B6EF6" stroke-width="2"/>
+            <circle cx="30" cy="25" r="8" stroke="#E8FF57" stroke-width="2"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">GOLIWALA</text>
+          </svg>
+        </div>
+        <!-- Brand Box 6 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 15V19M21 15H29" stroke="#E8FF57" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M21 21H29L33 33C34 36 31 38 28 38H22C19 38 16 36 17 33L21 21Z" stroke="#7B6EF6" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="25" cy="30" r="2.5" fill="#E8FF57"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">CREATIVE</text>
+          </svg>
+        </div>
+        <!-- Brand Box 7 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 15L35 32H15L25 15Z" stroke="#7B6EF6" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="25" cy="15" r="3" fill="#E8FF57"/>
+            <circle cx="35" cy="32" r="3" fill="#E8FF57"/>
+            <circle cx="15" cy="32" r="3" fill="#E8FF57"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">NEXUS</text>
+          </svg>
+        </div>
+        <!-- Brand Box 8 -->
+        <div class="brand-box">
+          <svg class="brand-logo" viewBox="0 0 160 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 25H25L35 15" stroke="#7B6EF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 25L35 35" stroke="#E8FF57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 25L38 25" stroke="#5C5A72" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="52" y="31" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="0.18em" fill="#5C5A72">SPECTRA</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- =============================================
+         CONTACT / FOOTER
+         ============================================= -->
+    <section id="contact" class="section contact-section" aria-label="Contact">
+    <div class="container">
+
+      <div class="contact-top reveal-up">
+        <div class="section-tag">Get In Touch</div>
+        
+        <h2 class="contact-headline-huge">
+          LET'S START<br><em>SOMETHING</em> COOL
+        </h2>
+
+        <!-- Premium Contact Cards Grid -->
+        <div class="contact-cards-grid">
+          <!-- Card 1: Say Hello -->
+          <div class="contact-card reveal-left magnetic">
+            <span class="contact-card-tag">Say Hello</span>
+            <div class="contact-card-body">
+              <a href="mailto:hemalmakwana08@gmail.com" class="contact-card-link">hemalmakwana08@gmail.com</a>
+              <a href="tel:+917778975114" class="contact-card-link">+91 7778975114</a>
+              <a href="tel:+919316342266" class="contact-card-link">+91 9316342266</a>
+            </div>
+          </div>
+
+          <!-- Card 2: Stalk Me -->
+          <div class="contact-card reveal-right">
+            <span class="contact-card-tag">Stalk Me</span>
+            <div class="contact-social-grid">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-capsule magnetic">Instagram</a>
+              <a href="https://behance.net"   target="_blank" rel="noopener noreferrer" class="social-capsule magnetic">Behance</a>
+              <a href="https://linkedin.com"  target="_blank" rel="noopener noreferrer" class="social-capsule magnetic">LinkedIn</a>
+              <a href="https://fiverr.com"    target="_blank" rel="noopener noreferrer" class="social-capsule magnetic">Fiverr</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <div class="footer-left-col">
+          <div class="footer-logo" aria-hidden="true" style="margin-bottom: 0.8rem;">
+            <svg class="footer-logo-svg" viewBox="0 0 72 52" width="44" height="32" fill="none" style="display: block;">
+              <defs>
+                <linearGradient id="fm-g1" x1="0" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%"   stop-color="#e8e4ff"/>
+                  <stop offset="100%" stop-color="#7B6EF6"/>
+                </linearGradient>
+                <linearGradient id="fm-g2" x1="28" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%"   stop-color="#7B6EF6"/>
+                  <stop offset="100%" stop-color="#E8FF57"/>
+                </linearGradient>
+                <linearGradient id="fm-g3" x1="0" y1="0" x2="72" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%"   stop-color="rgba(123,110,246,0.6)"/>
+                  <stop offset="100%" stop-color="rgba(232,255,87,0.4)"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="36" cy="26" rx="34" ry="24" stroke="rgba(123,110,246,0.3)" stroke-width="0.8" fill="none"/>
+              <path d="M2 16 L2 3 L15 3" stroke="url(#fm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M57 3 L70 3 L70 16" stroke="url(#fm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 36 L2 49 L15 49" stroke="url(#fm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M57 49 L70 49 L70 36" stroke="url(#fm-g3)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="10" y1="9" x2="10" y2="43" stroke="url(#fm-g1)" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="10" y1="26" x2="30" y2="26" stroke="url(#fm-g1)" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="30" y1="9" x2="30" y2="43" stroke="url(#fm-g1)" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="30" y1="9"  x2="44" y2="32" stroke="url(#fm-g2)" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="44" y1="32" x2="58" y2="9" stroke="url(#fm-g2)" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="58" y1="9"  x2="58" y2="43" stroke="url(#fm-g2)" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="footer-copy">&copy; 2026 Hemal Makwana. All rights reserved.</p>
+        </div>
+
+        <div></div>
+
+        <nav class="footer-nav-numbered" aria-label="Footer navigation">
+          <a href="index.html#hero" class="footer-nav-item"><span>01.</span> Home</a>
+          <a href="about.html" class="footer-nav-item"><span>02.</span> About Me</a>
+          <a href="index.html#services" class="footer-nav-item"><span>03.</span> Services</a>
+          <a href="index.html#work"  class="footer-nav-item"><span>04.</span> Work</a>
+        </nav>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       VIDEO LIGHTBOX
+       ============================================= -->
+  <div id="video-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Video Player">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close video player">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M17 5L5 17M5 5L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="lightbox-desc-panel">
+        <p class="lightbox-desc-text" id="lightbox-desc"></p>
+      </div>
+      <div class="lightbox-video-wrap" id="lightbox-video-wrap"></div>
+    </div>
+  </div>
+
+  <!-- =============================================
+       SCRIPTS
+       ============================================= -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="about.js"></script>
+
+</body>
+</html>
